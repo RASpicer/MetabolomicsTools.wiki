@@ -4,36 +4,55 @@ Version: 1
 ## Description	
 Analysis of Lipid Experiments (ALEX) is designed for metabolite identification of multiplexed FT MS data. Lipids are identified using the ALEX lipid database containing >20,000 lipid species. This can be searched as part of the GUI or on a web-based tool, which requires a m/z list as input. For calibration of FT MS data, the identity of a well characterised lock-mass ion must be known for the online tool. For the pipeline it can be calculated automatically, using lock mass adjustment. A three-point quadratic interpolation is used for estimating the centroid m/z values of lock mass ions. Lipids can also be quantified using the Orange software. 
 
-##Functionality	
+## Functionality	
+- Annotation
 
-##Instrument Data Type	
+## Instrument Data Type	
+- MS/DI-MS/Orbitrap DI-MS
 
-##Approaches	
+## Approaches	
+- Lipidomics/Targeted
 
-##Computer Skills	
+## Computer Skills	
+Advanced
 
-##Software Type	
+## Software Type	
+- Pipeline 
+- Python Package
+- Web App
 
-##Interface	
+## Interface	
+- Command line interface
+- Web user interface
 
-##Operating System (OS)	
+## Operating System (OS)	
+Windows XP
 
-##Language	
+## Language	
+C++, Python, SQLite, PHP, Lisp
 
-##Dependencies 	
+## Dependencies 	
+MSFileReader 2.2 (Thermo Scientific), Python 2.7, NumPy, PySide, comtypes, SciPy
 
-##Input Formats - Open	
+## Input Formats - Open	
+N/A
 
-##Input Formats - Proprietary	
+## Input Formats - Proprietary	
+Thermo Fisher Scientific .raw
 
-##Published	
+## Published	
+2013
 
-##Last Updated	
+## Last Updated	
+2013
 
-##License	
+## License	
 
-##Website	
+## Website	
+http://mslipidomics.info/contents/?page_id=133
 
-##Paper	
+## Paper	
+http://www.ncbi.nlm.nih.gov/pubmed/24244551
 
-##PMID
+## PMID
+24244551
