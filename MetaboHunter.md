@@ -31,7 +31,7 @@ Web user interface
 - Windows
 
 ## Language	
-Python
+PHP, Javascript, Perl
 
 ## Dependencies 	
 N/A
