@@ -1,3 +1,5 @@
 Welcome to the MetabolomicsTools wiki!
 
 [LC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/LC‐MS/)
+[GC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/GC-MS/)
+[NMR](https://github.com/RASpicer/MetabolomicsTools/wiki/NMR/)
