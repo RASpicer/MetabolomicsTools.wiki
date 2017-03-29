@@ -37,22 +37,21 @@ Python
 N/A
 
 ## Input Formats - Open	
-mzXML, Tree Format
+List of Peaks with amplitutes, .txt
 
 ## Input Formats - Proprietary	
 N/A
 
 ## Published	
-2013
+2009
 
 ## Last Updated
-2016	
+2015	
 
 ## License	
-Apache License 2.0
 
 ## Paper	
-http://www.ncbi.nlm.nih.gov/pubmed/23662787
+http://www.ncbi.nlm.nih.gov/pubmed/21999117
 
 ## PMID
-22111785
+21999117
