@@ -11,7 +11,7 @@ An R package for the annotation of preprocessed LC-MS data (a data.frame of feat
 - Annotation/MS/Level 4 - Unequivocal Molecular Formula
 
 ## Instrument Data Type	
-- LC-MS
+- MS/LC-MS
 
 ## Approaches	
 - Metabolomics/Untargeted
