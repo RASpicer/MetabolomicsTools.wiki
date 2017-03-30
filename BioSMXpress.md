@@ -53,4 +53,4 @@ SMILES
 http://www.ncbi.nlm.nih.gov/pubmed/25859612
 
 ## PMID
-20185625
+25859612
