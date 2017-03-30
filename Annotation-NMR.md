@@ -1,9 +1,9 @@
-| Software            | Functionality                                               | Instrument Data Type                    | Approaches          |
-|---------------------|-------------------------------------------------------------|-----------------------------------------|---------------------|
-| [CCPN Metabolomics](https://github.com/RASpicer/MetabolomicsTools/wiki/CCPN-Metabolomics)   | Annotation                                                  | NMR/1D NMR, NMR/2D NMR                  |                     |
-| [BATMAN](https://github.com/RASpicer/MetabolomicsTools/wiki/BATMAN)              | Annotation                                                  | NMR/1H NMR                              |                     |
-| [MetaboHunter](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboHunter)        | Annotation                                                  | NMR/1H NMR                              |                     |
-| [Bayesil](https://github.com/RASpicer/MetabolomicsTools/wiki/Bayesil)             | Preprocessing, Annotation                                   | NMR/1H NMR                              |                     |
-| [SpinAssign](https://github.com/RASpicer/MetabolomicsTools/wiki/SpinAssign)          | Annotation                                                  | NMR/2D 1H, 13C-HSQC NMR 1D NMR          |                     |
-| [MetaboMiner](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboMiner)         | Annotation                                                  | NMR/2D TOCSY NMR, NMR/2D HSQC NMR       |                     |
-| [COLMAR](https://github.com/RASpicer/MetabolomicsTools/wiki/COLMAR)              | Annotation                                                  | NMR/Covariance NMR                      |                     |
+| Software            | Functionality                                               | Instrument Data Type                    |
+|---------------------|-------------------------------------------------------------|-----------------------------------------|
+| [CCPN Metabolomics](https://github.com/RASpicer/MetabolomicsTools/wiki/CCPN-Metabolomics)   | Annotation                                                  | NMR/1D NMR, NMR/2D NMR                  |
+| [BATMAN](https://github.com/RASpicer/MetabolomicsTools/wiki/BATMAN)              | Annotation                                                  | NMR/1H NMR                              |
+| [MetaboHunter](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboHunter)        | Annotation                                                  | NMR/1H NMR                              |
+| [Bayesil](https://github.com/RASpicer/MetabolomicsTools/wiki/Bayesil)             | Preprocessing, Annotation                                   | NMR/1H NMR                              |
+| [SpinAssign](https://github.com/RASpicer/MetabolomicsTools/wiki/SpinAssign)          | Annotation                                                  | NMR/2D 1H, 13C-HSQC NMR 1D NMR          |
+| [MetaboMiner](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboMiner)         | Annotation                                                  | NMR/2D TOCSY NMR, NMR/2D HSQC NMR       |
+| [COLMAR](https://github.com/RASpicer/MetabolomicsTools/wiki/COLMAR)              | Annotation                                                  | NMR/Covariance NMR                      |
