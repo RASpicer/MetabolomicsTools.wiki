@@ -1,1 +1,49 @@
 Annotation
+
+| Software            | Functionality                                               | Instrument Data Type                    | Approaches          |
+|---------------------|-------------------------------------------------------------|-----------------------------------------|---------------------|
+| [MS-LAMP](https://github.com/RASpicer/MetabolomicsTools/wiki/MS%E2%80%90LAMP)             | Annotation/MS/Level 3 - Tentative Candidates                | MS                                      | Lipidomics          |
+| [MyCompoundID](https://github.com/RASpicer/MetabolomicsTools/wiki/MyCompoundID)        | Annotation/MS/Level 2a - Library Spectrum Match             | MS                                      |                     |
+| [VaLID](https://github.com/RASpicer/MetabolomicsTools/wiki/VaLID)               | Annotation/MS/Level 3 - Tentative Candidates                | MS                                      | Lipidomics          |
+| [LipidQA](https://github.com/RASpicer/MetabolomicsTools/wiki/LipidQA)             | Preprocessing, Post-processing, Annotation                  | MS/DI-M/DI-MS/MS                        | Lipidomics          |
+| [LipidXplorer](https://github.com/RASpicer/MetabolomicsTools/wiki/LipidXplorer)        | Preprocessing, Annotation                                   | MS/DI-MS/DI-MS/MS                       | Lipidomics          |
+| [ALEX](https://github.com/RASpicer/MetabolomicsTools/wiki/ALEX)                | Annotation                                                  | MS/DI-MS/Orbitrap DI-MS                 | Targeted,Lipidomics |
+| [Rdisop](https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)              | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/FT-ICR-MS, MS/QTOF-MS                |                     |
+| [MetaQuant](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaQuant)           | Annotation, Other Tools                                     | MS/GC-MS                                | Targeted            |
+| [MSeasy](https://github.com/RASpicer/MetabolomicsTools/wiki/MSeasy)              | Preprocessing, Annotation                                   | MS/GC-MS                                |                     |
+| [eRah](https://github.com/RASpicer/MetabolomicsTools/wiki/eRah)                | Preprocessing, Annotation                                   | MS/GC-MS/GC-TOF/MS, MS/GC-MS/GC-qTOF/MS |                     |
+| [MMSAT](https://github.com/RASpicer/MetabolomicsTools/wiki/MMSAT)               | Preprocessing, Annotation                                   | MS/GC/MS/GC-MS SRMMS/LC-MS/LC-MS SRM    | Targeted            |
+| [MetiTree](https://github.com/RASpicer/MetabolomicsTools/wiki/MetiTree)            | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/LC-MS                                |                     |
+| [EasyLCMS](https://github.com/RASpicer/MetabolomicsTools/wiki/EasyLCMS)            | Preprocessing, Annotation                                   | MS/LC-MS                                | Targeted            |
+| [LIMSA](https://github.com/RASpicer/MetabolomicsTools/wiki/LIMSA)               | Preprocessing, Annotation                                   | MS/LC-MSMS/DI-MS/DI-MS/MS               | Lipidomics          |
+| [AStream](https://github.com/RASpicer/MetabolomicsTools/wiki/AStream)             | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/LC-MS                                | Untargeted          |
+| [CAMERA](https://github.com/RASpicer/MetabolomicsTools/wiki/CAMERA)              | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/LC-MS                                | Untargeted          |
+| [FingerID](https://github.com/RASpicer/MetabolomicsTools/wiki/FingerID)            | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS                                |                     |
+| [FragPred](https://github.com/RASpicer/MetabolomicsTools/wiki/FragPred)            | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS                                | Targeted            |
+| [HR3](https://github.com/RASpicer/MetabolomicsTools/wiki/HR3)                 | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/LC-MS                                |                     |
+| [Metabolome Searcher](https://github.com/RASpicer/MetabolomicsTools/wiki/Metabolome Searcher) | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS                                | Untargeted          |
+| [MetaboSearch](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboSearch)        | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS                                | Untargeted          |
+| [mzOS](https://github.com/RASpicer/MetabolomicsTools/wiki/mzOS)                | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS                                | Untargeted          |
+| [ProbMetab](https://github.com/RASpicer/MetabolomicsTools/wiki/ProbMetab)           | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS                                |                     |
+| [mzMatch](https://github.com/RASpicer/MetabolomicsTools/wiki/mzMatch)             | Preprocessing, Annotation/MS/Level 3 - Tentative Candidates | MS/LC-MS                                | Untargeted          |
+| [MolFind](https://github.com/RASpicer/MetabolomicsTools/wiki/MolFind)             | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/LC-MS/HPLC-MS                        |                     |
+| [MZedDB](https://github.com/RASpicer/MetabolomicsTools/wiki/MZedDB)              | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/LC-MS/LC-ESI-MS                      | Untargeted          |
+| [CFM-ID](https://github.com/RASpicer/MetabolomicsTools/wiki/CFM-ID)              | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       |                     |
+| [Lipid-Pro](https://github.com/RASpicer/MetabolomicsTools/wiki/Lipid-Pro)           | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Lipidomics          |
+| [MetFamily](https://github.com/RASpicer/MetabolomicsTools/wiki/MetFamily)           | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS/LC-MS/MS                       | Untargeted          |
+| [MS2Analyzer](https://github.com/RASpicer/MetabolomicsTools/wiki/MS2Analyzer)         | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Untargeted          |
+| [MSFINDER](https://github.com/RASpicer/MetabolomicsTools/wiki/MSFINDER)            | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS/LC-MS/MS                       | Untargeted          |
+| [MAGMa](https://github.com/RASpicer/MetabolomicsTools/wiki/MAGMa)               | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS, MS/LC-MS/LC-MS^n     |                     |
+| [PUTMEDID-LCMS](https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)       | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS/UPLC-MS                        |                     |
+| MetFrag(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)             | Annotation/MS/Level 2a - Library Spectrum Match             | MS/MSn                                  |                     |
+| MetFusion(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)           | Annotation/MS/Level 3 - Tentative Candidates                | MS/MSn                                  |                     |
+| SIRIUS(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)              | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/MSn                                  |                     |
+| CCPN Metabolomics(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)   | Annotation                                                  | NMR/1D NMR, NMR/2D NMR                  |                     |
+| BATMAN(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)              | Annotation                                                  | NMR/1H NMR                              |                     |
+| MetaboHunter(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)        | Annotation                                                  | NMR/1H NMR                              |                     |
+| Bayesil(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)             | Preprocessing, Annotation                                   | NMR/1H NMR                              |                     |
+| SpinAssign(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)          | Annotation                                                  | NMR/2D 1H, 13C-HSQC NMR 1D NMR          |                     |
+| MetaboMiner(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)         | Annotation                                                  | NMR/2D TOCSY NMR, NMR/2D HSQC NMR       |                     |
+| COLMAR(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)              | Annotation                                                  | NMR/Covariance NMR                      |                     |
+| BioSMXpress(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)         | Annotation                                                  |                                         |                     |
+| MI-PACK(https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)             | Annotation/MS/Level 3 - Tentative Candidates                |                                         |                     |
