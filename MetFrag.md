@@ -1,5 +1,5 @@
 # MetFrag
-Version: 2.20
+Version: 2.3.1
 
 ## Website
 http://c-ruttkies.github.io/MetFrag/
@@ -36,6 +36,7 @@ Basic
 Java, R
 
 ## Dependencies 	
+Java ≥ 1.6, Apache Maven ≥ 3.0.4
 R (≥ 3.0.1) KEGGREST, rcdk 3.2.8.3
 
 ## Input Formats - Open	
@@ -47,7 +48,7 @@ Peaklist
 2011
 
 ## Last Updated
-2015	
+2017	
 
 ## License	
 GPL (≥ 2.1)
