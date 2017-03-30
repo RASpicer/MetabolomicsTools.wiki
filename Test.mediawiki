@@ -1,4 +1,4 @@
-{| class="wikitable"
+{| class="wikitable sortable"
 ! Software
 ! Functionality
 ! Instrument Data Type
