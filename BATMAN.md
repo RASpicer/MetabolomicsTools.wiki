@@ -1,5 +1,5 @@
 # BATMAN
-Version: 1.2.1
+Version: 1.2.1.08
 
 ## Website	
 http://batman.r-forge.r-project.org/
@@ -34,7 +34,7 @@ Command line interface
 R, C++, MATLAB
 
 ## Dependencies 	
-R ≥ 2.12.1, doSNOW, plotrix
+R ≥ 2.15.0,doSNOW, foreach, iterators, snow, utils, plotrix
 
 ## Input Formats - Open	
 ASCII, R
@@ -46,7 +46,7 @@ Bruker
 2011
 
 ## Last Updated	
-2014
+2016
 
 ## License	
 GPL-2
