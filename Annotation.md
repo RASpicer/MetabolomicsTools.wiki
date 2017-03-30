@@ -1,11 +1,11 @@
 | Software            | Functionality                                               | Instrument Data Type                    | Approaches          |
 |---------------------|-------------------------------------------------------------|-----------------------------------------|---------------------|
+| [ALEX](https://github.com/RASpicer/MetabolomicsTools/wiki/ALEX)                | Annotation                                                  | MS/DI-MS/Orbitrap DI-MS                 | Targeted,Lipidomics |
 | [MS-LAMP](https://github.com/RASpicer/MetabolomicsTools/wiki/MS%E2%80%90LAMP)             | Annotation/MS/Level 3 - Tentative Candidates                | MS                                      | Lipidomics          |
 | [MyCompoundID](https://github.com/RASpicer/MetabolomicsTools/wiki/MyCompoundID)        | Annotation/MS/Level 2a - Library Spectrum Match             | MS                                      |                     |
 | [VaLID](https://github.com/RASpicer/MetabolomicsTools/wiki/VaLID)               | Annotation/MS/Level 3 - Tentative Candidates                | MS                                      | Lipidomics          |
 | [LipidQA](https://github.com/RASpicer/MetabolomicsTools/wiki/LipidQA)             | Preprocessing, Post-processing, Annotation                  | MS/DI-M/DI-MS/MS                        | Lipidomics          |
 | [LipidXplorer](https://github.com/RASpicer/MetabolomicsTools/wiki/LipidXplorer)        | Preprocessing, Annotation                                   | MS/DI-MS/DI-MS/MS                       | Lipidomics          |
-| [ALEX](https://github.com/RASpicer/MetabolomicsTools/wiki/ALEX)                | Annotation                                                  | MS/DI-MS/Orbitrap DI-MS                 | Targeted,Lipidomics |
 | [Rdisop](https://github.com/RASpicer/MetabolomicsTools/wiki/Rdisop)              | Annotation/MS/Level 4 - Unequivocal Molecular Formula       | MS/FT-ICR-MS, MS/QTOF-MS                |                     |
 | [MetaQuant](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaQuant)           | Annotation, Other Tools                                     | MS/GC-MS                                | Targeted            |
 | [MSeasy](https://github.com/RASpicer/MetabolomicsTools/wiki/MSeasy)              | Preprocessing, Annotation                                   | MS/GC-MS                                |                     |
