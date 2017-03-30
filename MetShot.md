@@ -37,17 +37,21 @@ R
 CAMERA, xcms, XML, class, Biobase
 
 ## Input Formats - Open	
+mzData, mzML, mzXML, netCDF
 
 ## Input Formats - Proprietary	
+N/A
 
 ## Published	
-
+2012
 
 ## Last Updated
-	
+2016	
 
 ## License	
+GPL (≥ 2)
 
 ## Paper	
+http://link.springer.com/article/10.1007%2Fs11306-012-0401-0
 
 ## PMID
