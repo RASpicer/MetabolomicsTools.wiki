@@ -1,0 +1,231 @@
+{| class="wikitable"
+! Software
+! Functionality
+! Instrument Data Type
+! Approaches
+|-
+| MS-LAMP
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS
+| Lipidomics
+|-
+| MyCompoundID
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS
+| 
+|-
+| VaLID
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS
+| Lipidomics
+|-
+| LipidQA
+| Preprocessing, Post-processing, Annotation
+| MS/DI-M/DI-MS/MS
+| Lipidomics
+|-
+| LipidXplorer
+| Preprocessing, Annotation
+| MS/DI-MS/DI-MS/MS
+| Lipidomics
+|-
+| ALEX
+| Annotation
+| MS/DI-MS/Orbitrap DI-MS
+| Targeted,Lipidomics
+|-
+| Rdisop
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/FT-ICR-MS, MS/QTOF-MS
+| 
+|-
+| MetaQuant
+| Annotation, Other Tools
+| MS/GC-MS
+| Targeted
+|-
+| MSeasy
+| Preprocessing, Annotation
+| MS/GC-MS
+| 
+|-
+| eRah
+| Preprocessing, Annotation
+| MS/GC-MS/GC-TOF/MS, MS/GC-MS/GC-qTOF/MS
+| 
+|-
+| MMSAT
+| Preprocessing, Annotation
+| MS/GC/MS/GC-MS SRMMS/LC-MS/LC-MS SRM
+| Targeted
+|-
+| MetiTree
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/LC-MS
+| 
+|-
+| EasyLCMS
+| Preprocessing, Annotation
+| MS/LC-MS
+| Targeted
+|-
+| LIMSA
+| Preprocessing, Annotation
+| MS/LC-MSMS/DI-MS/DI-MS/MS
+| Lipidomics
+|-
+| AStream
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/LC-MS
+| Untargeted
+|-
+| CAMERA
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/LC-MS
+| Untargeted
+|-
+| FingerID
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS/LC-MS
+| 
+|-
+| FragPred
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS
+| Targeted
+|-
+| HR3
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/LC-MS
+| 
+|-
+| Metabolome Searcher
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS
+| Untargeted
+|-
+| MetaboSearch
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS
+| Untargeted
+|-
+| mzOS
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS
+| Untargeted
+|-
+| ProbMetab
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS
+| 
+|-
+| mzMatch
+| Preprocessing, Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS
+| Untargeted
+|-
+| MolFind
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/LC-MS/HPLC-MS
+| 
+|-
+| MZedDB
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/LC-MS/LC-ESI-MS
+| Untargeted
+|-
+| CFM-ID
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS/LC-MS/LC-MS/MS
+| 
+|-
+| Lipid-Pro
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS/LC-MS/LC-MS/MS
+| Lipidomics
+|-
+| MetFamily
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS/LC-MS/MS
+| Untargeted
+|-
+| MS2Analyzer
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS/LC-MS/LC-MS/MS
+| Untargeted
+|-
+| MSFINDER
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS/LC-MS/MS
+| Untargeted
+|-
+| MAGMa
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS/LC-MS/LC-MS/MS, MS/LC-MS/LC-MS^n
+| 
+|-
+| PUTMEDID-LCMS
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/LC-MS/UPLC-MS
+| 
+|-
+| MetFrag
+| Annotation/MS/Level 2a - Library Spectrum Match
+| MS/MSn
+| 
+|-
+| MetFusion
+| Annotation/MS/Level 3 - Tentative Candidates
+| MS/MSn
+| 
+|-
+| SIRIUS
+| Annotation/MS/Level 4 - Unequivocal Molecular Formula
+| MS/MSn
+| 
+|-
+| CCPN Metabolomics
+| Annotation
+| NMR/1D NMR, NMR/2D NMR
+| 
+|-
+| BATMAN
+| Annotation
+| NMR/1H NMR
+| 
+|-
+| MetaboHunter
+| Annotation
+| NMR/1H NMR
+| 
+|-
+| Bayesil
+| Preprocessing, Annotation
+| NMR/1H NMR
+| 
+|-
+| SpinAssign
+| Annotation
+| NMR/2D 1H, 13C-HSQC NMR 1D NMR
+| 
+|-
+| MetaboMiner
+| Annotation
+| NMR/2D TOCSY NMR, NMR/2D HSQC NMR
+| 
+|-
+| COLMAR
+| Annotation
+| NMR/Covariance NMR
+| 
+|-
+| BioSMXpress
+| Annotation
+| 
+| 
+|-
+| MI-PACK
+| Annotation/MS/Level 3 - Tentative Candidates
+| 
+| 
+|}
