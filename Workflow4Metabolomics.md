@@ -11,7 +11,7 @@ Workflow4Metabolomics provides a comprehensive tool for metabolomics data prepro
 - Workflow
 
 ## Instrument Data Type	
-- MS/Lc-MS
+- MS/LC-MS
 
 ## Approaches	
 - 
