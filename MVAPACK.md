@@ -26,8 +26,7 @@ Command line interface
 
 ## Operating System (OS)	
 - Unix/Linux
-- Mac OS (not Mac OS for KNIME)
-- Windows
+- Mac OS 
  
 ## Language	
 Octave
