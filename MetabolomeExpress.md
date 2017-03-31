@@ -27,7 +27,7 @@ Web user interface
 
 ## Operating System (OS)	
 - Unix/Linux
-- Mac OS (not Mac OS for KNIME)
+- Mac OS
 - Windows
  
 ## Language	
