@@ -1,5 +1,5 @@
 # IPO
-Version: 1.7.5
+Version: 1.1.0
 
 ## Website
 https://github.com/glibiseller/IPO
@@ -32,7 +32,7 @@ Unix/Linux, Mac OS, Windows
 R
 
 ## Dependencies 	
-CAMERA, xcms, rsm, devtools
+xcms, rsm, CAMERA, grDevices, graphics, stats, utils
 
 ## Input Formats - Open	
 mzData, mzML, mzXML, netCDF
@@ -47,7 +47,7 @@ N/A
 2016	
 
 ## License	
-GPL-2
+GPL (≥ 2) + file LICENSE
 
 ## Paper	
 http://www.ncbi.nlm.nih.gov/pubmed/25888443
