@@ -1,5 +1,5 @@
 # ChemoSpec
-Version: 4.4.1
+Version: 4.4.17
 
 ## Website
 https://cran.r-project.org/web/packages/ChemoSpec/index.html
@@ -48,7 +48,7 @@ N/A
 2014
 
 ## Last Updated
-2016	
+2017	
 
 ## License	
 GPL-3
