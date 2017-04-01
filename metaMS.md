@@ -1,5 +1,5 @@
 # metaMS
-Version: 1.6
+Version: 1.10.0
 
 ## Website
 https://www.bioconductor.org/packages/release/bioc/html/metaMS.html
@@ -47,7 +47,7 @@ N/A
 2014
 
 ## Last Updated
-2015	
+2016	
 
 ## License	
 GPL (≥ 2)
