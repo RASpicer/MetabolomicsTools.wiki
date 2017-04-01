@@ -1,5 +1,5 @@
 # msPurity
-Version: 1.1.0
+Version: 1.1.1
 
 ## Website
 https://bioconductor.org/packages/devel/bioc/html/msPurity.html
@@ -47,7 +47,7 @@ N/A
 2016
 
 ## Last Updated
-2016	
+2017	
 
 ## License	
 GPL (>= 2)
