@@ -1,5 +1,5 @@
 # batchCorr
-Version: 0.1.7
+Version: 0.1.8
 
 ## Website
 https://gitlab.com/CarlBrunius/batchCorr
@@ -46,9 +46,10 @@ N/A
 2016
 
 ## Last Updated
-2016	
+2017	
 
 ## License	
+GPL-2
 
 ## Paper	
 http://www.ncbi.nlm.nih.gov/pubmed/27746707
