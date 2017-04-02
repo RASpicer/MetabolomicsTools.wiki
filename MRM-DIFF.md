@@ -1,5 +1,4 @@
 # MRM-DIFF
-Version: 2.30
 
 ## Website
 http://prime.psc.riken.jp/Metabolomics_Software/MRM-DIFF/index.html
@@ -42,9 +41,9 @@ Reifycs .ABF, .mzML
 N/A
 
 ## Published	
-2014
+
 ## Last Updated	
-2016 
+2014
 
 ## License	
 
