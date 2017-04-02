@@ -16,3 +16,4 @@ The Metabolomics Tools Wiki aims to classify metabolomics software tools by eith
 - [Post-processing](https://github.com/RASpicer/MetabolomicsTools/wiki/Post%E2%80%90processing)
 - [Statistical Analysis](https://github.com/RASpicer/MetabolomicsTools/wiki/Statistical-Analysis)
 - [Other Tools](https://github.com/RASpicer/MetabolomicsTools/wiki/Other-Tools)
+- [Workflows](https://github.com/RASpicer/MetabolomicsTools/wiki/Workflows)
