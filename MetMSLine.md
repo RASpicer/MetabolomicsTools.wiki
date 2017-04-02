@@ -1,5 +1,5 @@
 # MetMSLine
-Version: 1.0.1
+Version: 1.1.0
 
 ## Website	
 http://wmbedmands.github.io/MetMSLine/
@@ -47,7 +47,7 @@ N/A
 2014
 
 ## Last Updated	
-2015
+2017
 
 ## License	
 GPL-3
