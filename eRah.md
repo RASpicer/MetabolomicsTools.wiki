@@ -1,5 +1,5 @@
 # eRah
-Version: 1.0.4
+Version: 1.0.5
 
 ## Website
 https://cran.r-project.org/web/packages/erah/index.html
@@ -48,7 +48,7 @@ N/A
 2016
 
 ## Last Updated
-2016	
+2017	
 
 ## License	
 GPL-2 | GPL-3
