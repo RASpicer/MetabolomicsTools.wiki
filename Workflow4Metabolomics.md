@@ -1,5 +1,5 @@
 # Workflow4Metabolomics
-Version: 2.5.1
+Version: 3.0
 
 ## Website	
 http://workflow4metabolomics.org/
@@ -46,7 +46,7 @@ N/A
 2014
 
 ## Last Updated	
-2016
+2017
 
 ## License	
 
