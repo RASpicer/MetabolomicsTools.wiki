@@ -1,5 +1,5 @@
 # SOAP-NMR
-Version: 1
+Version: 0.1.0
 
 ## Website
 https://github.com/ManonMartin/SOAP-NMR
@@ -46,7 +46,7 @@ Bruker FID
 2015
 
 ## Last Updated
-2016	
+2017	
 
 ## License	
 GPL-2
