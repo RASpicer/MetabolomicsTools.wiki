@@ -2,7 +2,7 @@
 Version: 1
 
 ## Website	
-https://bitbucket.org/sbeisken/masscascadeknime/wiki/Home
+https://bitbucket.org/beisken/masscascade
 
 ## Description	
 MassCascade is implemented in the KNIME workflow environment or alternatively can be accessed via the command line. It provides a modular pipeline for the analysis of LC-MS^n data. Data should be in the centroid format or they can be centroided with the implemented wavelet-based centroider. Firstly, a mass trace is built. The background is the subtracted and noise is reduced. At this stage the user can visualise the scans/ TIC. The data can then be normalised and filtered. Retention time alignment is performed using the obiwarp algorithm. For deconvolution Biemann and Savitzky Golay deconvolution are offered. Features can be compiled using Biemann or cosine compilers. A number of different filters are provided: Durbin, Feature and Mass. Two methods of smoothing are provided: Savitzky Golay smoother and Top Hat. For Putative Metabolite Annotation ChemSpider, MassBank and Metlin databases can be searched. Adducts can also be automatically annotated.
