@@ -49,6 +49,7 @@ N/A
 2017
 
 ## License	
+GPL-3
 
 ## Paper	
 http://www.ncbi.nlm.nih.gov/pubmed/25527831
