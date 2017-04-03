@@ -2,8 +2,8 @@ The Metabolomics Tools Wiki aims to classify metabolomics software tools by eith
 
 # Instrumental Data Type
 - [MS](https://github.com/RASpicer/MetabolomicsTools/wiki/MS/)
-  - [LC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/LC‐MS/)
-  - [GC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/GC-MS/)
+  - [LC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/LC%E2%80%90MS)
+  - [GC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/GC%E2%80%90MS)
   - [DI-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/DI%E2%80%90MS)
   - [CE-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/CE%E2%80%90MS)
 - [NMR](https://github.com/RASpicer/MetabolomicsTools/wiki/NMR/)
