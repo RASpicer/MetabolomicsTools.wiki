@@ -5,7 +5,7 @@ The Metabolomics Tools Wiki aims to classify metabolomics software tools by eith
   - [LC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/LC‐MS/)
   - [GC-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/GC-MS/)
   - [DI-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/DI%E2%80%90MS)
-  - [CE-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/CE-MS/)
+  - [CE-MS](https://github.com/RASpicer/MetabolomicsTools/wiki/CE%E2%80%90MS)
 - [NMR](https://github.com/RASpicer/MetabolomicsTools/wiki/NMR/)
 
 # Functionality
