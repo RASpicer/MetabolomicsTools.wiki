@@ -110,4 +110,4 @@
 | [XCMS Online](https://github.com/RASpicer/MetabolomicsTools/wiki/XCMS-Online)           | Workflow                                           | MS/LC-MS, MS/GC-MS                        | Untargeted                              |
 | [MetaboAnalyst](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboAnalyst)         | Workflow                                           | MS/LC-MS, MS/GC-MS, NMR                   |                                         |
 | [MetabolomeExpress](https://github.com/RASpicer/MetabolomicsTools/wiki/MetabolomeExpress)     | Workflow                                           | MS/GC-MS                                  |                                         |
-| [specmine](https://github.com/RASpicer/MetabolomicsTools/wiki/specmine)              | Workflow                                           | MS/LC-MS, MS/GC-MS, NMR, IR, UV/VIS, Rama |                                         |
+| [specmine](https://github.com/RASpicer/MetabolomicsTools/wiki/specmine)              | Workflow                                           | MS/LC-MS, MS/GC-MS, NMR, IR, UV/VIS, Raman |                                         |
