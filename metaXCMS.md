@@ -1,5 +1,5 @@
 # metaXCMS
-<span style=“color:green;”>Deprecated</span> 
+Deprecated
 
 Version: 0.1.20
 
