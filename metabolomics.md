@@ -54,5 +54,7 @@ N/A
 GPL-2 | GPL-3
 
 ## Paper	
+http://www.ncbi.nlm.nih.gov/pubmed/23150939
 
 ## PMID
+23150939
