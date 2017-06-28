@@ -7,8 +7,10 @@
 | [SIMAT](https://github.com/RASpicer/MetabolomicsTools/wiki/SIMAT)              | Preprocessing             | MS/GC-MS/GC-MS - SIM                       | Targeted            |
 | [SpectConnect](https://github.com/RASpicer/MetabolomicsTools/wiki/SpectConnect)       | Preprocessing             | MS/GC-MS                                   |                     |
 | [TargetSearch](https://github.com/RASpicer/MetabolomicsTools/wiki/TargetSearch)       | Preprocessing             | MS/GC-MS                                   | Targeted            |
-| [MetaboliteDetector](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboliteDetector) | Preprocessing             | MS/GC-MS                                   | Targeted,Untargeted |
+| [MetaboliteDetector](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboliteDetector) | Preprocessing             | MS/GC-MS                                   | Targeted, Untargeted |
 | [MET-IDEA](https://github.com/RASpicer/MetabolomicsTools/wiki/MET%E2%80%90IDEA)           | Preprocessing             | MS/GC-MS, MS/LC-MS                         | Targeted            |
+| [TNO-DECO](https://github.com/RASpicer/MetabolomicsTools/wiki/TNO‐DECO)              | Preprocessing                                      | MS/GC-MS, MS/LC-MS                        | Untargeted                                |
+| [TracMass2](https://github.com/RASpicer/MetabolomicsTools/wiki/TracMass2)              | Preprocessing                                      | MS/GC-MS, MS/LC-MS                        | Untargeted                                |
 | [eRah](https://github.com/RASpicer/MetabolomicsTools/wiki/eRah)               | Preprocessing, Annotation | MS/GC-MS/GC-TOF/MS MS/GC-MS/GC-qTOF/MS     |                     |
 | [MSeasy](https://github.com/RASpicer/MetabolomicsTools/wiki/MSeasy)             | Preprocessing, Annotation | MS/GC-MS                                   |                     |
 | [cosmiq](https://github.com/RASpicer/MetabolomicsTools/wiki/cosmiq)             | Preprocessing             | MS/GC-MS, MS/LC-MS                         | Untargeted          |
@@ -22,8 +24,11 @@
 | [XCMS](https://github.com/RASpicer/MetabolomicsTools/wiki/XCMS)               | Preprocessing             | MS/GC-MS, MS/LC-MS/LC-MS/MS                | Untargeted          |
 | [RANSY/RAMSY](https://github.com/RASpicer/MetabolomicsTools/wiki/RANSY-RAMSY)        | Preprocessing             | MS/GC-MS, MS/LC-MS, NMR                    |                     |
 | [MMSAT](https://github.com/RASpicer/MetabolomicsTools/wiki/MMSAT)              | Preprocessing, Annotation | MS/GC-MS/GC-MS SRM, MS/LC-MS/LC-MS SRM     | Targeted            |
+| [MathDAMP](https://github.com/RASpicer/MetabolomicsTools/wiki/MathDAMP)               | Preprocessing, Post-processing, Annotation         | MS/CE-MS, MS/GC-MS                         | Untargeted                              |
+| [MetaBox](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaBox)                 | Annotation/Level 2a - Library Spectrum Match       | MS/GC-MS        |                                         |
 | [MetaQuant](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaQuant)          | Annotation, Other Tools   | MS/GC-MS                                   | Targeted            |
 | [MSClust](https://github.com/RASpicer/MetabolomicsTools/wiki/MSClust)            | Other Tools               | MS/GC-MS, MS/LC-MS                         |                     |
+| [GAVIN](https://github.com/RASpicer/MetabolomicsTools/wiki/GAVIN)               | Other Tools                                        | MS/GC-MS                        | Targeted                                         |
 | [crmn](https://github.com/RASpicer/MetabolomicsTools/wiki/crmn)               | Post-Processing           | MS/GC-MS, MS/LC-MS                         |                     |
 | [metabomxtr](https://github.com/RASpicer/MetabolomicsTools/wiki/metabomxtr)         | Post-Processing           | MS/GC-MS, MS/LC-MS                         | Untargeted          |
 | [MetNorm](https://github.com/RASpicer/MetabolomicsTools/wiki/MetNorm)            | Post-Processing           | MS/GC-MS, MS/LC-MS, NMR                    |                     |
