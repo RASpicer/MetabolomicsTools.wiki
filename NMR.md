@@ -1,11 +1,13 @@
 | Software          | Functionality                                        | Instrument Data Type                       |
 |-------------------|------------------------------------------------------|--------------------------------------------|
 | [GSim](https://github.com/RASpicer/MetabolomicsTools/wiki/GSim)              | Preprocessing                                        | NMR/1D NMR, NMR/2D NMR                     |
+| [icoshift](https://github.com/RASpicer/MetabolomicsTools/wiki/icoshift)              | Preprocessing                                        | NMR/1H NMR                     |
 | [Newton](https://github.com/RASpicer/MetabolomicsTools/wiki/Newton)            | Preprocessing                                        | NMR/2D 1H, 13C-HSQC NMR                    |
 | [Nmrglue](https://github.com/RASpicer/MetabolomicsTools/wiki/Nmrglue)           | Preprocessing                                        | NMR                                        |
 | [rNMR](https://github.com/RASpicer/MetabolomicsTools/wiki/rNMR)              | Preprocessing                                        | NMR/1D NMR, NMR/2D NMR                     |
 | [SOAP-NMR](https://github.com/RASpicer/MetabolomicsTools/wiki/SOAP%E2%80%90NMR)          | Preprocessing                                        | NMR/1H NMR                                 |
 | [Bayesil](https://github.com/RASpicer/MetabolomicsTools/wiki/Bayesil)           | Preprocessing, Annotation                            | NMR/1H NMR                                 |
+| [MatNMR](https://github.com/RASpicer/MetabolomicsTools/wiki/MatNMR)          | Preprocessing, Post-Processing | NMR/1D NMR, NMR/2D NMR                                 |
 | [Automics](https://github.com/RASpicer/MetabolomicsTools/wiki/Automics)          | Preprocessing, Post-Processing, Statistical Analysis | NMR/1H NMR                                 |
 | [ChemoSpec](https://github.com/RASpicer/MetabolomicsTools/wiki/ChemoSpec)         | Preprocessing                                        | NMR, IR, Raman                             |
 | [RANSY/RAMSY](https://github.com/RASpicer/MetabolomicsTools/wiki/RANSY-RAMSY)       | Preprocessing                                        | NMR, MS/LC-MS, MS/GC-MS                    |
@@ -22,6 +24,7 @@
 | [MetaboMiner](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboMiner)       | Annotation                                           | NMR/2D TOCSY NMR, NMR/2D HSQC NMR          |
 | [SpinAssign](https://github.com/RASpicer/MetabolomicsTools/wiki/SpinAssign)        | Annotation                                           | NMR/2D 1H, 13C-HSQC NMR, NMR/1D NMR        |
 | [MetSizeR](https://github.com/RASpicer/MetabolomicsTools/wiki/MetSizeR)          | Other Tools/Experimental Design                      | NMR, MS                                    |
+| [MetaboQuant](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboQuant)          | Other Tools | NMR/1D NMR, NMR/2D NMR                                    |
 | [MVAPACK](https://github.com/RASpicer/MetabolomicsTools/wiki/MVAPACK)           | Workflow                                             | NMR/1H NMR                                 |
 | [MetaboAnalyst](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboAnalyst)     | Workflow                                             | NMR, MS/LC-MS, MS/GC-MS                    |
 | [specmine](https://github.com/RASpicer/MetabolomicsTools/wiki/specmine)          | Workflow                                             | NMR, IR, UV/VIS, Raman, MS/LC-MS, MS/GC-MS |
