@@ -11,7 +11,7 @@ Kernel-Based Metabolite Differential Analysis (KMDA) is a CRAN package, which pr
 - Post-Processing
 
 ## Instrument Data Type	
-- 
+- MS
 
 ## Approaches	
 - 
