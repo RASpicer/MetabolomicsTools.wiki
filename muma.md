@@ -22,7 +22,7 @@ Metabolomics Univariate and Multivariate Analysis (muma - a CRAN package) provid
 Advanced
 
 ## Software Type	
-Package
+R Package
 
 ## Interface	
 Command line interface
