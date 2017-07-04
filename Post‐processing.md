@@ -3,7 +3,7 @@
 | [batchCorr](https://github.com/RASpicer/MetabolomicsTools/wiki/batchCorr)    | Post-processing                       | MS/LC-MS                |            |
 | [crmn](https://github.com/RASpicer/MetabolomicsTools/wiki/crmn)         | Post-Processing                       | MS/LC-MS, MS/GC-MS      |            |
 | [EigenMS](https://github.com/RASpicer/MetabolomicsTools/wiki/EigenMS)      | Post-Processing                       | MS/LC-MS/LC-MS/MS       |            |
-| [KMDA](https://github.com/RASpicer/MetabolomicsTools/wiki/KMDA)         | Post-Processing                       |                         |            |
+| [KMDA](https://github.com/RASpicer/MetabolomicsTools/wiki/KMDA)         | Post-Processing                       | MS                         |            |
 | [metabomxtr](https://github.com/RASpicer/MetabolomicsTools/wiki/metabomxtr)   | Post-Processing                       | MS/LC-MS, MS/GC-MS      | Untargeted |
 | [Metabonorm](https://github.com/RASpicer/MetabolomicsTools/wiki/Metabonorm)   | Post-Processing                       | NMR/1H NMR              |            |
 | [MetabR](https://github.com/RASpicer/MetabolomicsTools/wiki/MetabR)       | Post-Processing                       | MS/LC-MS                |            |
