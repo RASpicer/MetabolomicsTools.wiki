@@ -53,7 +53,7 @@ N/A
 GPL
 
 ## Paper	
-http://www.ncbi.nlm.nih.gov/pubmed/20128615
+https://www.ncbi.nlm.nih.gov/pubmed/19015140
 
 ## PMID
-20128615
+19015140
