@@ -4,6 +4,7 @@
 | [MyCompoundID](https://github.com/RASpicer/MetabolomicsTools/wiki/MyCompoundID)        | Annotation/MS/Level 2a - Library Spectrum Match             | MS                                      |                     |
 | [FingerID](https://github.com/RASpicer/MetabolomicsTools/wiki/FingerID)            | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS                                |                     |
 | [CFM-ID](https://github.com/RASpicer/MetabolomicsTools/wiki/CFM-ID)              | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       |                     |
+| [CSI:FingerID](https://github.com/RASpicer/MetabolomicsTools/wiki/CSI:FingerID)              | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       |                     |
 | [Lipid-Pro](https://github.com/RASpicer/MetabolomicsTools/wiki/Lipid-Pro)           | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Lipidomics          |
 | [MS2Analyzer](https://github.com/RASpicer/MetabolomicsTools/wiki/MS2Analyzer)         | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Untargeted          |
 | [MAGMa](https://github.com/RASpicer/MetabolomicsTools/wiki/MAGMa)               | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS, MS/LC-MS/LC-MS^n     |                     |
