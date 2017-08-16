@@ -1,14 +1,14 @@
 | Software            | Functionality                                               | Instrument Data Type                    | Approaches          |
 |---------------------|-------------------------------------------------------------|-----------------------------------------|---------------------|
 | [MetaQuant](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaQuant)           | Annotation, Other Tools                                     | MS/GC-MS                                | Targeted            |
-| [MyCompoundID](https://github.com/RASpicer/MetabolomicsTools/wiki/MyCompoundID)        | Annotation/MS/Level 2a - Library Spectrum Match             | MS                                      |                     |
-| [FingerID](https://github.com/RASpicer/MetabolomicsTools/wiki/FingerID)            | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS                                |                     |
 | [CFM-ID](https://github.com/RASpicer/MetabolomicsTools/wiki/CFM-ID)              | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       |                     |
 | [CSI:FingerID](https://github.com/RASpicer/MetabolomicsTools/wiki/CSI:FingerID)              | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       |                     |
+| [FingerID](https://github.com/RASpicer/MetabolomicsTools/wiki/FingerID)            | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS                                |                     |
 | [Lipid-Pro](https://github.com/RASpicer/MetabolomicsTools/wiki/Lipid-Pro)           | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Lipidomics          |
-| [MS2Analyzer](https://github.com/RASpicer/MetabolomicsTools/wiki/MS2Analyzer)         | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Untargeted          |
 | [MAGMa](https://github.com/RASpicer/MetabolomicsTools/wiki/MAGMa)               | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS, MS/LC-MS/LC-MS^n     |                     |
 | [MetFrag](https://github.com/RASpicer/MetabolomicsTools/wiki/MetFrag)             | Annotation/MS/Level 2a - Library Spectrum Match             | MS/MSn                                  |                     |
+| [MS2Analyzer](https://github.com/RASpicer/MetabolomicsTools/wiki/MS2Analyzer)         | Annotation/MS/Level 2a - Library Spectrum Match             | MS/LC-MS/LC-MS/MS                       | Untargeted          |
+| [MyCompoundID](https://github.com/RASpicer/MetabolomicsTools/wiki/MyCompoundID)        | Annotation/MS/Level 2a - Library Spectrum Match             | MS                                      |                     |
 | [MS-LAMP](https://github.com/RASpicer/MetabolomicsTools/wiki/MS%E2%80%90LAMP)             | Annotation/MS/Level 3 - Tentative Candidates                | MS                                      | Lipidomics          |
 | [VaLID](https://github.com/RASpicer/MetabolomicsTools/wiki/VaLID)               | Annotation/MS/Level 3 - Tentative Candidates                | MS                                      | Lipidomics          |
 | [FragPred](https://github.com/RASpicer/MetabolomicsTools/wiki/FragPred)            | Annotation/MS/Level 3 - Tentative Candidates                | MS/LC-MS                                | Targeted            |
