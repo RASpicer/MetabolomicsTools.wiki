@@ -8,6 +8,7 @@
 | [mQTL.NMR](https://github.com/RASpicer/MetabolomicsTools/wiki/mQTL.NMR)         | Statistical Analysis                                 | NMR/1H NMR           |            |
 | [RFmarkerDetector](https://github.com/RASpicer/MetabolomicsTools/wiki/RFmarkerDetector) | Statistical Analysis                                 |                      |            |
 | [ropls](https://github.com/RASpicer/MetabolomicsTools/wiki/ropls)            | Statistical Analysis                                 |                      |            |
+| [metaP](https://github.com/RASpicer/MetabolomicsTools/wiki/metaP)            | Statistical Analysis, Pathway Analysis                                 | MS                      |            |
 | [Automics](https://github.com/RASpicer/MetabolomicsTools/wiki/Automics)         | Preprocessing, Post-Processing, Statistical Analysis | NMR/1H NMR           |            |
 | [metabolomics](https://github.com/RASpicer/MetabolomicsTools/wiki/metabolomics)     | Post-Processing, Statistical Analysis                | MS,NMR               |            |
 | [muma](https://github.com/RASpicer/MetabolomicsTools/wiki/muma)             | Post-processing, Statistical Analysis                | MS,NMR               |            |
