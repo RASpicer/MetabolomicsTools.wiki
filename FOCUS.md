@@ -1,7 +1,4 @@
 # FOCUS
-``` diff
-- Deprecated
-```
 Version: 1.1
 
 ## Website
