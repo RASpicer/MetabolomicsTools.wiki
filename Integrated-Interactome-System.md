@@ -11,14 +11,12 @@ Integrated Interactome System (IIS) is a web-based tool that allows integration 
 - Pathway Analysis
 
 ## Instrument Data Type
-- Multi-omics
-- Y2H
-- Proteomics
-- Transcriptomics
-- Metabolomics
 
 ## Approaches
--
+- Multi-omics
+- Metabolomics
+- Proteomics
+- Transcriptomics
 
 ## Computer Skills
 Web App
