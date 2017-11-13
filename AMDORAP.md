@@ -11,7 +11,7 @@ Accurate m/z detection method for LC-orbitrap (AMDORAP) provides preprocessing o
 - Preprocessing
 
 ## Instrument Data Type	
-- MS/LC-MS/LC-MS (Orbitrap)
+- MS/LC-MS/Orbitrap LC-MS 
 
 ## Approaches	
 - Untargeted
