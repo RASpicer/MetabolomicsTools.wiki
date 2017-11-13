@@ -1,7 +1,7 @@
 | Software              | Functionality                                      | Instrument Data Type                      | Approaches                              |
 |-----------------------|----------------------------------------------------|-------------------------------------------|-----------------------------------------|
 | [ALLocator](https://github.com/RASpicer/MetabolomicsTools/wiki/ALLocator)             | Preprocessing                                      | MS/LC-MS/LC-ESI-MS                        |                                         |
-| [AMDORAP](https://github.com/RASpicer/MetabolomicsTools/wiki/AMDORAP)               | Preprocessing                                      | MS/LC-MS/LC-MS (Orbitrap)                 | Untargeted                              |
+| [AMDORAP](https://github.com/RASpicer/MetabolomicsTools/wiki/AMDORAP)               | Preprocessing                                      | MS/LC-MS/Orbitrap LC-MS                | Untargeted                              |
 | [apLCMS](https://github.com/RASpicer/MetabolomicsTools/wiki/apLCMS)                | Preprocessing                                      | MS/LC-MS/LC-FT-MS                         | Untargeted                              |
 | [decoMS2](https://github.com/RASpicer/MetabolomicsTools/wiki/decoMS2)               | Preprocessing                                      | MS/LC-MS                                  | Untargeted                              |
 | [FeatureFinderMetabo](https://github.com/RASpicer/MetabolomicsTools/wiki/FeatureFinderMetabo)   | Preprocessing                                      | MS/LC-MS/Centroid LC-MS                   |                                         |
