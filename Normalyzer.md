@@ -11,12 +11,12 @@ This R package is designed to evaluate the suitability of different normalisatio
 - Post-processing
 
 ## Instrument Data Type
-- Proteomics
-- DNA microarray
-- Metabolomics
+
 
 ## Approaches
--
+- DNA microarray
+- Metabolomics
+- Proteomics
 
 ## Computer Skills
 Advanced
