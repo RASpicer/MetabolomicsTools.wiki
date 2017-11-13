@@ -8,7 +8,7 @@
 | [IPO](https://github.com/RASpicer/MetabolomicsTools/wiki/IPO)                  | Other Tools/Software Optimisation     | MS/LC-MS                             | Untargeted |
 | [MetaboQC](https://github.com/RASpicer/MetabolomicsTools/wiki/MetaboQC)             | Other Tools/Software Optimisation     | MS/LC-MS                             | Untargeted |
 | [MetShot](https://github.com/RASpicer/MetabolomicsTools/wiki/MetShot)              | Other Tools/Experimental Optimisation | MS/LC-MS/LC-MS/MS                    | Targeted   |
-| [MetSizeR](https://github.com/RASpicer/MetabolomicsTools/wiki/MetSizeR)             | Other Tools/Experimental Optimisation | MS, NMR                              | Targeted   |
+| [MetSizeR](https://github.com/RASpicer/MetabolomicsTools/wiki/MetSizeR)             | Other Tools/Experimental Design | MS, NMR                              | Targeted   |
 | [MSClust](https://github.com/RASpicer/MetabolomicsTools/wiki/MSClust)              | Other Tools                           | MS/GC-MSMS/LC-MS                     |            |
 | [msPurity](https://github.com/RASpicer/MetabolomicsTools/wiki/msPurity)             | Other Tools                           | MS/LC-MS/LC-MS/MS, MS/DI-MS/DI-MS/MS |            |
 | [mzR](https://github.com/RASpicer/MetabolomicsTools/wiki/mzR)                  | Other Tools                           | MS                                   |            |
