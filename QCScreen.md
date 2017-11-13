@@ -11,7 +11,7 @@ This tool allows for the quality assessment of HRLC-MS data. It provides visuali
 - Other Tools/Quality Assessment
 
 ## Instrument Data Type	
-- MS/LC-MS/Centroid HRLC-MS
+- MS/LC-MS/Centroid LCHR-MS
 
 ## Approaches	
 -
