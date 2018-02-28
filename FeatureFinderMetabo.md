@@ -1,5 +1,5 @@
 # FeatureFinderMetabo
-Version: 2.1.0
+Version: 2.2.0
 
 ## Website
 http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/TOPP_FeatureFinderMetabo.html
