@@ -1,5 +1,5 @@
 # alsace
-Version: 1.10.0
+Version: 1.14.0
 
 ## Website	
 https://www.bioconductor.org/packages/release/bioc/html/alsace.html
@@ -46,7 +46,7 @@ N/A
 2014
 
 ## Last Updated	
-2014
+2017
 
 ## License	
 GPL (≥ 2)
