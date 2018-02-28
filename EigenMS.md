@@ -1,5 +1,5 @@
 # EigenMS
-Version: march2014
+Version: october2017
 
 ## Website	
 https://sourceforge.net/projects/eigenms/
@@ -46,7 +46,7 @@ N/A
 2009
 
 ## Last Updated	
-2015
+2017
 
 ## License	
 GPL-2
