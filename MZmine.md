@@ -1,5 +1,5 @@
 # MZmine
-Version: 2.23
+Version: 2.31
 
 ## Website
 http://mzmine.github.io/
@@ -48,7 +48,7 @@ Thermo Fisher Scientific .raw, waters .raw, Aglient .csv
 2005
 
 ## Last Updated
-2016
+2018
 
 ## License	
 GPL-2
