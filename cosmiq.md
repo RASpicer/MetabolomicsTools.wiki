@@ -1,5 +1,5 @@
 # cosmiq
-Version: 1.8.0
+Version: 1.12.0
 
 ## Website
 http://bioconductor.org/packages/release/bioc/html/cosmiq.html
@@ -47,7 +47,7 @@ N/A
 2014
 
 ## Last Updated
-2016
+2017
 
 ## License	
 GPL-3
