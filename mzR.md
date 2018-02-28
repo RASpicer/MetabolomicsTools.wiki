@@ -1,5 +1,5 @@
 # mzR
-Version: 2.8.1
+Version: 2.12.0
 
 ## Website
 http://bioconductor.org/packages/release/bioc/html/mzR.html
@@ -44,7 +44,7 @@ Rcpp (≥ 0.10.1), methods, utils
 2011
 
 ## Last Updated
-2016	
+2018	
 
 ## License	
 Artistic-2.0
