@@ -35,7 +35,7 @@ Web user interface
 ## Dependencies 	
 
 ## Input Formats - Open	
-
+The parent mass, MS1 and MS/MS1
 
 ## Input Formats - Proprietary	
 N/A
@@ -47,7 +47,6 @@ N/A
 2016
 
 ## License	
-The parent mass, MS1 and MS/MS1
 
 ## Paper	
 https://www.ncbi.nlm.nih.gov/pubmed/26392543
