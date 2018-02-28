@@ -1,5 +1,5 @@
 # mQTL.NMR
-Version: 1.8.0
+Version: 1.12.0
 
 ## Website	
 https://www.bioconductor.org/packages/release/bioc/html/mQTL.NMR.html
@@ -46,7 +46,7 @@ N/A
 2015
 
 ## Last Updated	
-2016
+2017
 
 ## License	
 Artistic-2.0
