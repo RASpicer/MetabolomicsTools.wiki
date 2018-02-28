@@ -1,5 +1,5 @@
 # XCMS
-Version: 1.50.1
+Version: 3.0.0
 
 ## Website
 http://bioconductor.org/packages/release/bioc/html/xcms.html
@@ -47,7 +47,7 @@ N/A
 2005
 
 ## Last Updated
-2016
+2018
 
 ## License	
 GPL (≥ 2) and file license
