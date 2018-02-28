@@ -1,5 +1,5 @@
 # flagme
-Version: 1.30.0
+Version: 1.34.0
 
 ## Website
 https://bioconductor.org/packages/release/bioc/html/flagme.html
@@ -46,7 +46,7 @@ ChromaTOF
 2014
 
 ## Last Updated
-2016
+2017
 
 ## License	
 LGPL (>=2)
