@@ -1,5 +1,5 @@
 # Nmrglue
-Version: 0.6-dev
+Version: 0.6
 
 ## Website
 https://www.nmrglue.com/
