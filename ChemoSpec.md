@@ -1,5 +1,5 @@
 # ChemoSpec
-Version: 4.4.17
+Version: 4.4.97
 
 ## Website
 https://cran.r-project.org/web/packages/ChemoSpec/index.html
