@@ -1,4 +1,4 @@
-# SOAP-NMR
+# PepsNMR
 Version: 0.1.0
 
 ## Website
@@ -46,7 +46,7 @@ Bruker FID
 2015
 
 ## Last Updated
-2017	
+2018	
 
 ## License	
 GPL-2
