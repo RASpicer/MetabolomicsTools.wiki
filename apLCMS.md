@@ -1,5 +1,5 @@
 # apLCMS
-Version: 6.2.0
+Version: 6.3.3
 
 ## Website
 http://web1.sph.emory.edu/apLCMS/
@@ -46,7 +46,7 @@ N/A
 2009
 
 ## Last Updated
-2016	
+2017	
 
 ## License	
 GPL (≥ 2)
