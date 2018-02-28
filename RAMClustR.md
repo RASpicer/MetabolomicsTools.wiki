@@ -1,5 +1,5 @@
 # RAMClustR
-Version: 0.2
+Version: 0.4
 
 ## Website
 https://github.com/cbroeckl/RAMClustR
@@ -46,7 +46,7 @@ N/A
 2013
 
 ## Last Updated
-2016	
+2018	
 
 ## License	
 GPL-2
