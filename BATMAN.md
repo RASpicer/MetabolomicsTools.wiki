@@ -1,5 +1,5 @@
 # BATMAN
-Version: 1.2.1.08
+Version: 1.2.1.11
 
 ## Website	
 http://batman.r-forge.r-project.org/
@@ -46,7 +46,7 @@ Bruker
 2011
 
 ## Last Updated	
-2016
+2018
 
 ## License	
 GPL-2
