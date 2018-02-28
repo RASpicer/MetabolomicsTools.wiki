@@ -1,5 +1,5 @@
 # eMZed
-Version: 2.29.2.0
+Version: 2.29.4.0
 
 ## Website	
 http://emzed.ethz.ch/index.html
@@ -46,7 +46,7 @@ N/A
 2013
 
 ## Last Updated	
-2016
+2017
 
 ## License	
 GPL-2
