@@ -1,5 +1,5 @@
 # SIRIUS
-Version: 3.4
+Version: 4.0
 
 ## Website
 https://bio.informatik.uni-jena.de/software/sirius/
@@ -47,7 +47,7 @@ N/A
 2009
 
 ## Last Updated
-2017	
+2018	
 
 ## License	
 GPL
