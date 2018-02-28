@@ -1,5 +1,5 @@
 # MSFINDER
-Version: 2.10
+Version: 2.28
 
 ## Website
 http://prime.psc.riken.jp/Metabolomics_Software/
@@ -42,7 +42,7 @@ C++
 2015
 
 ## Last Updated
-2017
+2018
 
 ## License	
 
