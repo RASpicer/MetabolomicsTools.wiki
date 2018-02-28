@@ -1,5 +1,5 @@
 # MetaboAnalyst
-Version: 3.0
+Version: 4.0
 
 ## Website	
 http://www.metaboanalyst.ca/
@@ -48,7 +48,7 @@ N/A
 2009
 
 ## Last Updated	
-2017
+2018
 
 ## License	
 
