@@ -1,5 +1,5 @@
 # metabomxtr
-Version: 1.8.0
+Version: 1.12.0
 
 ## Website	
 https://www.bioconductor.org/packages/release/bioc/html/metabomxtr.html
@@ -47,7 +47,7 @@ N/A
 2014
 
 ## Last Updated	
-2016
+2018
 
 ## License	
 GPL-2
