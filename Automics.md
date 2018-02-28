@@ -1,5 +1,5 @@
 # Automics
-Version: 1220
+Version: 0.99
 
 ## Website
 http://www.softpedia.com/get/Science-CAD/Automics.shtml
