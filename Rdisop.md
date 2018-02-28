@@ -1,5 +1,5 @@
 # Rdisop
-Version: 1.34.0
+Version: 1.38.0
 
 ## Website
 http://bioconductor.org/packages/release/bioc/html/Rdisop.html
@@ -47,7 +47,7 @@ N/A
 2008
 
 ## Last Updated
-2016	
+2018	
 
 ## License	
 GPL-2
