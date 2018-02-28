@@ -1,5 +1,5 @@
 # ropls
-Version: 1.6.2
+Version: 1.10.0
 
 ## Website	
 http://bioconductor.org/packages/release/bioc/html/ropls.html
@@ -46,7 +46,7 @@ N/A
 2015
 
 ## Last Updated	
-2016
+2018
 
 ## License	
 CeCILL
