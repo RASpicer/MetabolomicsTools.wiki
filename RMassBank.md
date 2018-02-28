@@ -1,5 +1,5 @@
 # RMassBank
-Version: 2.2.1
+Version: 2.6.0
 
 ## Website
 https://bioconductor.org/packages/release/bioc/html/RMassBank.html
@@ -46,7 +46,7 @@ N/A
 2013
 
 ## Last Updated
-2016	
+2018	
 
 ## License	
 Artistic-2.0
