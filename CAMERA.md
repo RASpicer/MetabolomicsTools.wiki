@@ -1,5 +1,5 @@
 # CAMERA
-Version: 1.30.0
+Version: 1.34.0
 
 ## Website	
 http://bioconductor.org/packages/release/bioc/html/CAMERA.html
@@ -45,7 +45,7 @@ mzData, mzML, mzXML, netCDF
 2009
 
 ## Last Updated	
-2016
+2017
 
 ## License	
 GPL (≥ 2)
